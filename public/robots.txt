@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-appliance-ranger-preview.pages.dev/sitemap.xml
